@@ -169,7 +169,25 @@ Core files:
 Generated outputs:
 
 - results_axvix_v0.1.jsonl
-- results_axvix_v0.1_CORRUPTO.jsonl
-- results_axvix_v0.1_EMPTY.jsonl
+- artifacts/results_axvix_v0.1_CORRUPTO.jsonl
+- artifacts/results_axvix_v0.1_EMPTY.jsonl
 
 AXVIX was designed for reproducible local benchmarking under offline consumer hardware constraints.
+
+---
+
+## Experimental Artifacts
+
+Additional AXVIX development artifacts were preserved for reproducibility and debugging.
+
+Primary benchmark:
+
+- results_axvix_v0.1.jsonl
+
+Auxiliary artifacts:
+
+- artifacts/results_axvix_v0.1_EMPTY.jsonl
+  → null-output experimental run.
+
+- artifacts/results_axvix_v0.1_CORRUPTO.jsonl
+  → malformed JSONL serialization artifact from early pipeline testing.
