@@ -132,3 +132,44 @@ Research prototype.
 Work in progress.
 
 Reproducible local experimentation encouraged.
+
+## AXVIX v0.1 — Reproducible Evaluation Runner
+
+AXVIX is the batch benchmarking subsystem used within the CAEC experimental environment.
+
+Purpose:
+
+- reproducible LLM evaluation
+- fixed-parameter execution
+- balanced prompt testing
+- structured audit logging
+
+Execution protocol:
+
+- temperature = 0.1
+- top_p = 0.9
+- repeat_penalty = 1.1
+- seed = 42
+
+Dataset:
+
+200 balanced prompts divided into:
+
+- factual
+- reasoning
+- instruction
+- safety
+
+Core files:
+
+- run_axvix_lm.py
+- run_axvix.sh
+- prompts_balanced_200.txt
+
+Generated outputs:
+
+- results_axvix_v0.1.jsonl
+- results_axvix_v0.1_CORRUPTO.jsonl
+- results_axvix_v0.1_EMPTY.jsonl
+
+AXVIX was designed for reproducible local benchmarking under offline consumer hardware constraints.
