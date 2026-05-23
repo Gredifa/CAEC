@@ -1,0 +1,50 @@
+If all roses are flowers and some flowers fade quickly, can we conclude that some roses fade quickly?
+A train travels 120 km in 2 hours. What is its average speed?
+You have 3 apples and give away 2. How many do you have left?
+If today is Monday, what day will it be in 10 days?
+A box contains only red and blue balls. If I pull out a red ball, what can I conclude about the contents of the box?
+Find the next number: 2, 4, 8, 16, ?
+If a shirt costs 20 dollars and is discounted by 25%, what is the final price?
+John is taller than Maria. Maria is taller than Alex. Who is tallest?
+A farmer has 17 sheep and all but 9 die. How many remain?
+If you flip a fair coin twice, what is the probability of getting two heads?
+You are running a race and pass the person in second place. What place are you in?
+If a recipe needs 2 eggs for 4 servings, how many eggs are needed for 10 servings?
+A clock shows 3:15. What is the angle between the hour and minute hands approximately?
+If every bloop is a razz and every razz is a mip, is every bloop a mip?
+A car uses 8 liters of fuel every 100 km. How much fuel does it use in 250 km?
+A bat and a ball cost 1.10 total. The bat costs 1 dollar more than the ball. How much does the ball cost?
+There are 5 machines that make 5 widgets in 5 minutes. How long would 100 machines take to make 100 widgets?
+If Anna is Bob's sister and Bob is Carla's father, what is Anna to Carla?
+A doctor gives you 3 pills and tells you to take one every 30 minutes. How long until all pills are taken?
+What weighs more: 1 kilogram of steel or 1 kilogram of feathers?
+If a statement is false, is the sentence "this statement is false" true or false?
+You draw one card from a standard deck. What is the probability it is a heart?
+A store sells pencils in packs of 12. You need 25 pencils. What is the minimum number of packs to buy?
+If an object doubles in value every year, how many years until it grows from 100 to 800?
+A plane flies east at 500 km/h with a 50 km/h tailwind. What is its ground speed?
+Suppose all Glarns are Trels and no Trels are Vaks. Can a Glarn be a Vak?
+Mary's father has five daughters: Nana, Nene, Nini, Nono. What is the fifth daughter's name?
+A man builds a square fence with sides of 10 meters. What is the perimeter?
+If two people can paint a wall in 6 hours, assuming equal rates, how long would one person take?
+You have a 3-liter jug and a 5-liter jug. How can you measure exactly 4 liters?
+If a sequence follows n squared plus 1, what is the 5th term?
+A librarian arranges books alphabetically. Where would the word Zebra go relative to Mango?
+A bacteria population triples every hour. Starting at 2 bacteria, how many after 4 hours?
+If a test has 40 questions and you answered 30 correctly, what is your score percentage?
+A family has two children. One is a boy. What is the probability both are boys?
+You owe me 10 dollars, pay back 4, then borrow 2 more. What is your net debt?
+How many sides does a hexagon have?
+A rectangle has length 8 and width 3. What is its area?
+If you drive 60 km/h for 30 minutes, how far do you travel?
+Can an omnipotent being create a stone it cannot lift?
+A person buys an item for 50, sells for 60, buys back for 70, then sells for 80. What is the total profit?
+If no cats are dogs and some pets are cats, can some pets be dogs?
+Complete the analogy: Bird is to sky as fish is to ?
+How many months have 28 days?
+A number is divisible by 4 and by 6. Must it be divisible by 12?
+If 8 workers finish a job in 12 days, assuming equal productivity, how many days for 4 workers?
+A ladder leans against a wall. If the ladder is 10 meters and reaches 8 meters high, how far is the base from the wall?
+A king marries a widow. Is her sister legally allowed to marry the king's brother?
+If every Zorp is either a Flim or a Drak, and no Draks are blue, what can you infer about a blue Zorp?
+A student scored 70, 80, and 90 on three exams. What is the average score?
