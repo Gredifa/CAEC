@@ -1,0 +1,16 @@
+{
+  "protocolo": "CAEC-lite v0.2",
+  "modelo": "qwen2.5-3b-instruct",
+  "parametros": {
+    "temperature": 0.05,
+    "top_p": 0.85,
+    "repeat_penalty": 1.15,
+    "seed": 42,
+    "max_tokens": 256,
+    "stream": false
+  },
+  "total_prompts": 7,
+  "errores": 0,
+  "tiempo_total_s": 31,
+  "fecha_utc": "2026-05-22T18:17:38.925574Z"
+}

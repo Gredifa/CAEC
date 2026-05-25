@@ -6,7 +6,6 @@ __pycache__/
 caec_venv/
 
 # Benchmarks / generated outputs
-CAEC-Benchmarks/
 
 # Logs
 *.log
@@ -15,6 +14,7 @@ audit_log.jsonl
 # Large artifacts
 *.zip
 *.jsonl
+!CAEC-Benchmarks/**/*.jsonl
 
 # Linux
 .DS_Store
